@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+.media-info p::-webkit-scrollbar,
+.saved-media-list::-webkit-scrollbar,
+.saved-media-modal::-webkit-scrollbar {
+  width: 8px;
+  border-radius: 4px;
+}
+
+.media-info p::-webkit-scrollbar-thumb,
+.saved-media-list::-webkit-scrollbar-thumb,
+.saved-media-modal::-webkit-scrollbar-thumb {
+  background-color: theme("colors.stone.950");
+  border-radius: 4px;
+}
+
+.media-info p::-webkit-scrollbar-thumb:hover,
+.saved-media-list::-webkit-scrollbar-thumb:hover,
+.saved-media-modal::-webkit-scrollbar-thumb:hover {
+  background-color: theme("colors.stone.700");
+}
+
+.media-info p::-webkit-scrollbar-track,
+.saved-media-list::-webkit-scrollbar-track,
+.saved-media-modal::-webkit-scrollbar-track {
+  background: theme("colors.stone.900");
+  border-radius: 4px;
+}
